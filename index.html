@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StayBook | Hotel Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h2>StayBook</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#hotels">Hotels</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Find Your Perfect Stay</h1>
+        <p>Discover hotels and book your next journey.</p>
+
+        <div class="search">
+            <input type="text" placeholder="Where are you going?">
+            <input type="date">
+            <input type="date">
+            <button onclick="searchHotels()">Search Hotels</button>
+        </div>
+    </section>
+
+    <section id="hotels">
+        <h2>Popular Hotels</h2>
+        <div id="hotel-list"></div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
